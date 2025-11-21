@@ -1,0 +1,301 @@
+customer_id,name,email,phone,country,join_date
+CUS-000001,Fatou Mensah,user1@example.com,+22990625760,Ghana,20 Oct 2024
+CUS-000002,Koffi Mensah,user2example.com,+22992937099,Benin,2025-02-15
+CUS-000003,Jean Dossou,user3@example.com,+22992949245,Côte d'Ivoire,04/07/2025
+CUS-000004,Aminata Sow,user4@example.com,+22990609681,Côte d'Ivoire,2024-11-13
+CUS-000005,Fatou Okoro,user5@example.com,+22996660463,Benin,27/07/2024
+CUS-000006,Jean Dossou,user6@example.com,+22993125790,Benin,2025-02-04
+CUS-000007,Fatou Dupont,user7@example.com,+22994856449,Bénin,23/03/2025
+CUS-000008,Jean Agbo,user8@example.com,+22990155477,Ghana,29 Mar 2024
+CUS-000009,Fatou Sow,user9@example.com,+22991800206,Togô,2025-09-18
+CUS-000010,Aminata Okoro,user10@example.com,+22995621073,Benin,2024/06/28
+CUS-000011,Grace Okoro,user11@example.com,+22999115069,Benin,2024-05-20
+CUS-000012,Koffi Dossou,user12@example.com,+22992251501,Bénin,12-21-2024
+CUS-000013,Koffi Mensah,user13@example.com,+22997852085,Ghana,05-09-2024
+CUS-000014,Fatou Mensah,user14@example.com,+22991889899,Ghana,2024-04-30
+CUS-000015,Didier Sow,user15@example.com,+22997699307,Nigeria,03-15-2025
+CUS-000016,Jean Agbo,user16@example.com,+22993123902,Togo,2024-09-26
+CUS-000017,Aminata Dossou,user17@example.com,22995655803,Togo,06-07-2025
+CUS-000018,Didier Agbo,user18@example.com,+22999525788,CI,03/08/2025
+CUS-000019,Fatou Agbo,user19@example.com,+22993240708,Côte d'Ivoire,2024-09-18
+CUS-000020,Koffi Okoro,user20@example.com,+22996802999,France,28/04/2024
+CUS-000021,Fatou Okoro,user21@example.com,+22998644974,France,2024-01-03
+CUS-000022,Grace Sow,user22@example.com,+22996724865,Ghana,13/01/2024
+CUS-000023,Grace Okoro,user23@example.com,+22993100114,Togô,07 Jan 2025
+CUS-000024,Koffi Dossou,user24@example.com,+22998010350,Togo,2024-07-02
+CUS-000025,Didier Agbo,user25@example.com,+22994161539,Nigeria,05/03/2025
+CUS-000026,Koffi Okoro,user26@example.com,22996435310,Togô,03-02-2025
+CUS-000027,Jean Mensah,user27@example.com,+22994479421,CI,03-20-2024
+CUS-000028,Fatou Dupont,user28@example.com,+22995065810,France,23/02/2024
+CUS-000029,Didier Okoro,user29@example.com,+22999611287,Benin,2025-06-12
+CUS-000030,Didier Dupont,user30@example.com,22996032283,Benin,11 Mar 2024
+CUS-000031,Koffi Agbo,user31@example.com,+22991042273,Togo,11-14-2024
+CUS-000032,Aminata Okoro,user32@example.com,+22997808032,France,2025-04-12
+CUS-000033,Didier Agbo,user33@example.com,+22996801762,France,10-25-2024
+CUS-000034,Jean Dossou,user34@example.com,+22995217344,Togô,05 Sep 2024
+CUS-000035,Koffi Dossou,user35@example.com,+22994949909,Côte d'Ivoire,20/05/2025
+CUS-000036,Aminata Mensah,user36@example.com,+22993705235,Nigeria,13/07/2025
+CUS-000037,Koffi Mensah,user37@example.com,+22992240912,Togo,2025-02-23
+CUS-000038,Jean Agbo,user38@example.com,+22997633275,Côte d'Ivoire,2024-12-20
+CUS-000039,Grace Dupont,user39@example.com,+22996268384,France,02 Jan 2024
+CUS-000040,Grace Dossou,user40@example.com,+22999214625,Togo,2024-11-10
+CUS-000041,Aminata Okoro,user41@example.com,+22999018050,Ghana,31 Aug 2024
+CUS-000042,Didier Dupont,user42@example.com,+22993664338,Nigeria,02/03/2024
+CUS-000043,Aminata Sow,user43@example.com,+22999996107,Togo,2024-04-05
+CUS-000044,Didier Dupont,user44@example.com,+22991373555,Côte d'Ivoire,16 Jun 2025
+CUS-000045,Koffi Agbo,user45@example.com,+22998861274,France,16 Jan 2025
+CUS-000046,Grace Dupont,user46@example.com,+22991310346,Côte d'Ivoire,2024-03-27
+CUS-000047,Jean Okoro,user47@example.com,+22991882551,CI,14 Oct 2025
+CUS-000048,Jean Okoro,user48@example.com,22999188029,Benin,2025-08-04
+CUS-000049,Jean Mensah,user49@example.com,+22993391627,Benin,13/05/2024
+CUS-000050,Didier Okoro,user50@example.com,+22992514105,Côte d'Ivoire,18 Nov 2024
+CUS-000051,Didier Okoro,user51@example.com,+22998729882,Benin,11-30-2024
+CUS-000052,Fatou Dupont,user52@example.com,+22993446065,Benin,2024-08-27
+CUS-000053,Grace Mensah,user53@example.com,+22998201172,Côte d'Ivoire,2024-05-19
+CUS-000054,Jean Okoro,user54@example.com,22998562677,Togô,17 Jun 2024
+CUS-000055,Jean Mensah,user55@example.com,+22990933413,CI,2025-02-20
+CUS-000056,Aminata Sow,user56@example.com,+22998610869,Côte d'Ivoire,31 Jul 2024
+CUS-000057,Grace Dupont,user57@example.com,+22999460859,CI,2024-09-28
+CUS-000058,Koffi Agbo,user58@example.com,22997757420,Côte d'Ivoire,2024-11-07
+CUS-000059,Grace Agbo,user59@example.com,+22995170227,Togô,01/12/2024
+CUS-000060,Aminata Okoro,user60@example.com,+22996642917,Nigeria,09-11-2024
+CUS-000061,Didier Okoro,user61@example.com,+22990050591,Côte d'Ivoire,02-20-2024
+CUS-000062,Didier Agbo,user62@example.com,+22999702453,Côte d'Ivoire,2024-06-27
+CUS-000063,Grace Mensah,user63@example.com,22997108462,France,08/04/2025
+CUS-000064,Fatou Mensah,user64@example.com,+22991069713,Togô,14/04/2024
+CUS-000065,Aminata Mensah,user65@example.com,+22991010921,Bénin,04/03/2024
+CUS-000066,Aminata Agbo,user66@example.com,+22991157949,France,02-14-2025
+CUS-000067,Didier Dupont,user67@example.com,+22997920040,Bénin,2025-10-22
+CUS-000068,Jean Sow,user68@example.com,22996859648,Togô,2024/09/22
+CUS-000069,Didier Dossou,user69@example.com,+22992272119,Côte d'Ivoire,07/03/2024
+CUS-000070,Koffi Mensah,user70@example.com,+22997052503,Ghana,30/03/2025
+CUS-000071,Fatou Dupont,user71@example.com,+22996416943,Benin,2024/12/05
+CUS-000072,Aminata Dossou,user72@example.com,+22996333337,CI,2025-04-17
+CUS-000073,Jean Dossou,user73@example.com,+22999047957,CI,10 Aug 2025
+CUS-000074,Koffi Dossou,user74@example.com,+22995834610,Togô,08 Feb 2025
+CUS-000075,Aminata Sow,user75@example.com,+22999013701,Benin,12/03/2025
+CUS-000076,Aminata Dupont,user76@example.com,+22992136529,Togô,07-10-2024
+CUS-000077,Jean Dossou,user77@example.com,+22993736121,Benin,2024-06-01
+CUS-000078,Fatou Okoro,user78@example.com,+22990381435,Togô,23/09/2025
+CUS-000079,Grace Sow,user79@example.com,+22997767916,Togô,25 May 2025
+CUS-000080,Didier Okoro,user80@example.com,+22999134277,Côte d'Ivoire,2025-05-05
+CUS-000081,Fatou Sow,user81@example.com,+22996363203,Togo,27/01/2025
+CUS-000082,Fatou Dupont,user82@example.com,+22994152562,Bénin,20/10/2025
+CUS-000083,Didier Mensah,user83@example.com,+22992602504,Ghana,2025-07-10
+CUS-000084,Fatou Mensah,user84@example.com,+22991893218,Nigeria,02 Jan 2025
+CUS-000085,Aminata Okoro,user85@example.com,22997033690,Bénin,05-11-2025
+CUS-000086,Jean Okoro,user86@example.com,+22990262492,Nigeria,05-29-2025
+CUS-000087,Grace Dupont,user87example.com,+22991128954,Ghana,2024-07-03
+CUS-000088,Koffi Mensah,user88@example.com,+22990563316,CI,2024-08-12
+CUS-000089,Didier Agbo,user89@example.com,+22990816653,Nigeria,2024-10-14
+CUS-000090,Koffi Sow,user90@example.com,+22990742169,Côte d'Ivoire,04-28-2025
+CUS-000091,Jean Mensah,user91@example.com,+22993931560,Togô,26/08/2024
+CUS-000092,Grace Okoro,user92@example.com,+22990946973,Togô,09-03-2024
+CUS-000093,Jean Agbo,user93@example.com,+22994853035,CI,27/02/2024
+CUS-000094,Koffi Mensah,user94@example.com,+22999665527,CI,02-01-2025
+CUS-000095,Jean Dupont,user95@example.com,+22995379867,Togo,26/06/2024
+CUS-000096,Jean Sow,user96example.com,+22992403511,Togo,11-21-2024
+CUS-000097,Didier Sow,user97@example.com,+22998745141,Nigeria,01-29-2024
+CUS-000098,Grace Okoro,user98@example.com,+22995041569,CI,31/07/2025
+CUS-000099,Didier Sow,user99@example.com,+22999340180,France,11 Jul 2024
+CUS-000100,Fatou Agbo,user100@example.com,+22992938247,CI,28 Jun 2024
+CUS-000101,Grace Sow,user101@example.com,+22997167236,Bénin,27/02/2024
+CUS-000102,Fatou Dossou,user102@example.com,+22990786584,Togô,21 Jan 2024
+CUS-000103,Koffi Sow,user103@example.com,+22996394713,CI,20/09/2025
+CUS-000104,Grace Sow,user104@example.com,+22995347476,Ghana,14/12/2024
+CUS-000105,Aminata Agbo,user105@example.com,+22996849452,Benin,2024/11/27
+CUS-000106,Grace Agbo,user106@example.com,+22996315953,Togo,23/08/2025
+CUS-000107,Koffi Dupont,user107@example.com,+22999024938,Ghana,06-22-2025
+CUS-000108,Jean Sow,user108@example.com,+22993780654,Nigeria,17 Jan 2025
+CUS-000109,Fatou Dossou,user109@example.com,+22992421820,Bénin,12-10-2024
+CUS-000110,Jean Dossou,user110@example.com,+22990966769,Togô,10 Jun 2024
+CUS-000111,Fatou Okoro,user111@example.com,+22996987842,Nigeria,05-13-2025
+CUS-000112,Grace Sow,user112@example.com,+22992249703,France,07-29-2025
+CUS-000113,Didier Sow,user113@example.com,+22994278117,Togo,26/08/2025
+CUS-000114,Aminata Mensah,user114@example.com,+22991326581,Togô,28/10/2024
+CUS-000115,Koffi Mensah,user115@example.com,+22996225647,Togo,02 Jan 2024
+CUS-000116,Grace Okoro,user116@example.com,22993195751,Ghana,2025-08-04
+CUS-000117,Koffi Dupont,user117@example.com,22996327828,Ghana,21/11/2024
+CUS-000118,Didier Agbo,user118@example.com,+22990663497,France,16 Apr 2024
+CUS-000119,Fatou Dupont,user119@example.com,+22993156856,Benin,20/03/2024
+CUS-000120,Koffi Agbo,user120@example.com,+22999858018,Côte d'Ivoire,23/11/2024
+CUS-000121,Koffi Agbo,user121@example.com,+22999375955,Côte d'Ivoire,03-31-2024
+CUS-000122,Didier Dupont,user122@example.com,+22993504577,Ghana,28/09/2024
+CUS-000123,Grace Mensah,user123@example.com,+22995586214,Ghana,03-10-2024
+CUS-000124,Koffi Dupont,user124@example.com,+22990257256,Bénin,2024/04/20
+CUS-000125,Fatou Sow,user125@example.com,+22993188068,France,24 Mar 2025
+CUS-000126,Aminata Mensah,user126@example.com,+22991968239,CI,27 Feb 2025
+CUS-000127,Jean Sow,user127@example.com,+22998034958,Nigeria,25 Dec 2024
+CUS-000128,Fatou Dossou,user128@example.com,+22993431161,CI,05/05/2025
+CUS-000129,Koffi Mensah,user129@example.com,+22994015307,Côte d'Ivoire,2024-03-16
+CUS-000130,Fatou Dupont,user130@example.com,+22994748945,France,11-22-2024
+CUS-000131,Fatou Okoro,user131@example.com,+22998953163,Nigeria,03-16-2024
+CUS-000132,Aminata Sow,user132@example.com,+22995174467,Nigeria,19/01/2025
+CUS-000133,Fatou Agbo,user133@example.com,+22998603633,Nigeria,2025-07-14
+CUS-000134,Koffi Sow,user134@example.com,+22997818250,CI,20 Sep 2025
+CUS-000135,Grace Dupont,user135@example.com,22997876742,Togo,17/03/2025
+CUS-000136,Koffi Dossou,user136@example.com,+22995372622,Côte d'Ivoire,20/03/2025
+CUS-000137,Fatou Dupont,user137@example.com,+22996219396,Benin,05/12/2024
+CUS-000138,Fatou Dupont,user138@example.com,+22990766977,Bénin,02-23-2025
+CUS-000139,Didier Agbo,user139@example.com,+22993712363,Nigeria,31/10/2024
+CUS-000140,Fatou Dupont,user140@example.com,+22990272124,Côte d'Ivoire,06 Feb 2025
+CUS-000141,Grace Sow,user141@example.com,+22999798429,Côte d'Ivoire,2025-01-04
+CUS-000142,Koffi Agbo,user142@example.com,+22997005797,Ghana,28 Oct 2024
+CUS-000143,Koffi Mensah,user143example.com,+22993291551,Côte d'Ivoire,27/01/2024
+CUS-000144,Aminata Dossou,user144@example.com,+22996372653,France,2024-10-25
+CUS-000145,Koffi Okoro,user145@example.com,+22994122665,Ghana,04-28-2024
+CUS-000146,Aminata Dossou,user146@example.com,+22995663388,Benin,27 Apr 2025
+CUS-000147,Aminata Dossou,user147@example.com,+22998197701,Togô,2024-09-28
+CUS-000148,Jean Mensah,user148@example.com,+22998230828,Côte d'Ivoire,31/01/2025
+CUS-000149,Jean Sow,user149example.com,+22995908535,Nigeria,01-25-2025
+CUS-000150,Didier Dupont,user150@example.com,+22999169525,Benin,02-15-2024
+CUS-000151,Didier Agbo,user151@example.com,+22999095547,Benin,26/09/2024
+CUS-000152,Fatou Mensah,user152@example.com,+22990985360,Togô,2025-07-31
+CUS-000153,Didier Dossou,user153@example.com,+22991247057,Togo,2024-04-09
+CUS-000154,Didier Okoro,user154@example.com,+22990813936,Togo,08 Jul 2025
+CUS-000155,Aminata Dossou,user155example.com,+22996918793,Benin,26/08/2025
+CUS-000156,Aminata Dupont,user156@example.com,+22993882808,CI,31 Jan 2025
+CUS-000157,Didier Dossou,user157@example.com,22992533857,Nigeria,01/05/2025
+CUS-000158,Fatou Okoro,user158@example.com,22998484790,France,21 Mar 2024
+CUS-000159,Jean Okoro,user159@example.com,+22991014184,Togô,05/02/2024
+CUS-000160,Koffi Dupont,user160@example.com,+22998106820,Togô,04/04/2025
+CUS-000161,Fatou Dossou,user161@example.com,+22990263935,France,20/06/2024
+CUS-000162,Grace Sow,user162@example.com,22999255043,Bénin,2024-05-09
+CUS-000163,Koffi Dupont,user163@example.com,+22990280618,Togo,21/03/2025
+CUS-000164,Grace Dossou,user164@example.com,+22994609384,Togô,04/10/2025
+CUS-000165,Didier Dossou,user165@example.com,+22994809835,France,09-21-2024
+CUS-000166,Koffi Okoro,user166@example.com,22997223819,Togo,2024-03-09
+CUS-000167,Aminata Mensah,user167@example.com,+22993007598,CI,02-10-2025
+CUS-000168,Fatou Sow,user168@example.com,+22991615878,Benin,16 Jun 2025
+CUS-000169,Grace Okoro,user169@example.com,+22994042786,Ghana,13 Jan 2024
+CUS-000170,Koffi Okoro,user170@example.com,+22998832465,Benin,02/06/2024
+CUS-000171,Didier Sow,user171@example.com,+22995946534,Ghana,2025-08-19
+CUS-000172,Grace Dossou,user172@example.com,+22996658817,Togô,2025-07-30
+CUS-000173,Aminata Sow,user173@example.com,22996812009,Nigeria,07-02-2025
+CUS-000174,Aminata Mensah,user174@example.com,+22994080351,France,27 Sep 2024
+CUS-000175,Jean Dupont,user175example.com,+22993789255,Nigeria,08 Aug 2025
+CUS-000176,Grace Mensah,user176example.com,+22991352527,France,09 Oct 2024
+CUS-000177,Didier Agbo,user177@example.com,+22990531577,CI,15 Sep 2025
+CUS-000178,Fatou Sow,user178@example.com,22996362994,Côte d'Ivoire,05/12/2024
+CUS-000179,Jean Mensah,user179@example.com,+22997986040,Togô,05-01-2025
+CUS-000180,Jean Dossou,user180@example.com,22990158547,France,01-21-2024
+CUS-000181,Koffi Okoro,user181@example.com,+22991387242,Bénin,11-06-2024
+CUS-000182,Didier Dossou,user182@example.com,+22997279795,Bénin,2025-05-18
+CUS-000183,Grace Agbo,user183@example.com,+22995557798,Togo,21/08/2024
+CUS-000184,Aminata Okoro,user184@example.com,+22991599906,Togô,03-29-2025
+CUS-000185,Koffi Agbo,user185@example.com,+22990713900,Bénin,2025-03-02
+CUS-000186,Grace Agbo,user186@example.com,+22999509060,Togo,04 Aug 2024
+CUS-000187,Grace Sow,user187@example.com,+22990781180,Côte d'Ivoire,06-12-2025
+CUS-000188,Koffi Dossou,user188@example.com,+22994703878,Togô,11/06/2025
+CUS-000189,Grace Agbo,user189@example.com,+22999454126,Togô,02 Jun 2025
+CUS-000190,Koffi Dossou,user190@example.com,+22993009069,Bénin,2025-06-20
+CUS-000191,Jean Mensah,user191@example.com,+22995276177,Benin,2024-07-24
+CUS-000192,Jean Dupont,user192@example.com,22993475536,Ghana,2025-04-12
+CUS-000193,Fatou Mensah,user193@example.com,+22996682298,Côte d'Ivoire,07-22-2024
+CUS-000194,Aminata Dossou,user194example.com,+22995021033,Nigeria,20 Apr 2025
+CUS-000195,Jean Mensah,user195@example.com,+22994034453,Côte d'Ivoire,2024-05-06
+CUS-000196,Grace Dupont,user196@example.com,+22996528964,Nigeria,15 May 2025
+CUS-000197,Aminata Dupont,user197@example.com,+22999069132,Togo,04-30-2025
+CUS-000198,Grace Okoro,user198@example.com,+22992347981,France,2024-09-21
+CUS-000199,Didier Agbo,user199@example.com,+22991315798,Nigeria,2025-01-30
+CUS-000200,Jean Agbo,user200@example.com,+22995802559,Togo,08/08/2025
+CUS-000201,Koffi Dossou,user201@example.com,22997333124,France,24/10/2025
+CUS-000202,Aminata Sow,user202@example.com,+22991275374,Côte d'Ivoire,02 Oct 2024
+CUS-000203,Fatou Sow,user203@example.com,+22999992655,Bénin,10 Jan 2024
+CUS-000204,Didier Okoro,user204@example.com,+22995475691,Benin,24/10/2025
+CUS-000205,Jean Mensah,user205@example.com,22994585666,Nigeria,09/01/2024
+CUS-000206,Aminata Mensah,user206@example.com,+22997558977,Ghana,11-08-2024
+CUS-000207,Jean Agbo,user207@example.com,+22995969521,Benin,01-20-2025
+CUS-000208,Aminata Okoro,user208@example.com,+22996298619,Togo,11 Aug 2024
+CUS-000209,Fatou Sow,user209@example.com,+22999829353,Togo,17 Jun 2025
+CUS-000210,Grace Agbo,user210@example.com,+22991437708,Bénin,01-08-2024
+CUS-000211,Jean Okoro,user211@example.com,+22994955645,Ghana,08-31-2025
+CUS-000212,Didier Sow,user212@example.com,+22991233237,Togô,20 Apr 2024
+CUS-000213,Jean Dupont,user213@example.com,22992587398,Togo,10-10-2024
+CUS-000214,Didier Sow,user214@example.com,+22992588336,Côte d'Ivoire,09-24-2024
+CUS-000215,Aminata Dupont,user215@example.com,+22995312979,Ghana,13/06/2025
+CUS-000216,Aminata Mensah,user216@example.com,+22991535458,CI,06 Sep 2025
+CUS-000217,Grace Agbo,user217@example.com,22995171869,Togô,2024-05-23
+CUS-000218,Didier Mensah,user218@example.com,+22994525929,Bénin,10-29-2024
+CUS-000219,Aminata Sow,user219@example.com,+22991464604,Bénin,18 Feb 2025
+CUS-000220,Grace Dossou,user220@example.com,+22997530347,France,20/08/2025
+CUS-000221,Fatou Dupont,user221@example.com,+22998597330,Togo,15 Aug 2024
+CUS-000222,Jean Sow,user222@example.com,+22990440601,Benin,01-02-2025
+CUS-000223,Koffi Agbo,user223@example.com,22999298265,Côte d'Ivoire,25/07/2025
+CUS-000224,Didier Sow,user224@example.com,22995443037,Togô,27/04/2025
+CUS-000225,Didier Sow,user225@example.com,+22990207041,Togo,26/07/2025
+CUS-000226,Didier Agbo,user226@example.com,+22996506196,Ghana,2024-12-09
+CUS-000227,Grace Okoro,user227@example.com,+22999387465,Benin,08-16-2024
+CUS-000228,Jean Dupont,user228@example.com,+22994072543,Togo,12-05-2024
+CUS-000229,Grace Mensah,user229@example.com,+22992845129,Togo,28 Oct 2024
+CUS-000230,Koffi Dupont,user230@example.com,+22992843767,Togo,2025-04-26
+CUS-000231,Jean Mensah,user231@example.com,+22995052144,France,2025-08-20
+CUS-000232,Jean Mensah,user232@example.com,+22992448380,France,2024-07-18
+CUS-000233,Aminata Dupont,user233@example.com,22997292657,Nigeria,01-25-2025
+CUS-000234,Fatou Dupont,user234@example.com,+22995029008,Côte d'Ivoire,03/06/2024
+CUS-000235,Jean Sow,user235@example.com,+22991290526,Benin,16 Dec 2024
+CUS-000236,Fatou Mensah,user236@example.com,+22994137094,Côte d'Ivoire,13/04/2025
+CUS-000237,Aminata Agbo,user237@example.com,+22998318184,Côte d'Ivoire,2024-07-03
+CUS-000238,Koffi Sow,user238@example.com,+22993280754,Togo,08/10/2025
+CUS-000239,Koffi Dupont,user239@example.com,+22992273137,CI,2024-02-29
+CUS-000240,Aminata Dupont,user240@example.com,+22996638609,Bénin,02/08/2024
+CUS-000241,Grace Dupont,user241@example.com,+22996373495,Côte d'Ivoire,11 Jun 2024
+CUS-000242,Grace Dupont,user242@example.com,+22995528792,Togô,31/03/2024
+CUS-000243,Aminata Dossou,user243@example.com,+22997224541,France,10 Oct 2025
+CUS-000244,Jean Dupont,user244@example.com,+22999972258,Ghana,03 May 2025
+CUS-000245,Grace Agbo,user245@example.com,+22995379868,Côte d'Ivoire,30/06/2025
+CUS-000246,Koffi Dossou,user246@example.com,+22993369728,Benin,01-15-2024
+CUS-000247,Jean Dossou,user247@example.com,+22992980258,Togô,27/06/2025
+CUS-000248,Jean Mensah,user248@example.com,+22995354241,Ghana,05/01/2024
+CUS-000249,Koffi Sow,user249@example.com,+22998237735,Togo,12-18-2024
+CUS-000250,Grace Sow,user250@example.com,+22994067204,Togo,01-27-2025
+CUS-000251,Grace Mensah,user251@example.com,+22994702656,Côte d'Ivoire,02-16-2024
+CUS-000252,Jean Dupont,user252@example.com,+22996592357,Togo,04-11-2025
+CUS-000253,Aminata Mensah,user253@example.com,+22999459841,Benin,05-17-2024
+CUS-000254,Koffi Agbo,user254@example.com,+22999154137,France,05-16-2025
+CUS-000255,Fatou Mensah,user255@example.com,+22999229132,Benin,17 Jun 2024
+CUS-000256,Koffi Agbo,user256@example.com,22997744735,France,17/08/2024
+CUS-000257,Koffi Okoro,user257@example.com,+22993517316,Côte d'Ivoire,23/01/2024
+CUS-000258,Grace Dupont,user258@example.com,+22994887726,Ghana,2025-10-28
+CUS-000259,Grace Okoro,user259@example.com,+22991160289,Nigeria,10-17-2025
+CUS-000260,Koffi Dossou,user260@example.com,+22996864256,Togo,2025-09-30
+CUS-000261,Grace Dupont,user261@example.com,+22992335038,Ghana,2024-02-19
+CUS-000262,Grace Mensah,user262@example.com,+22994060441,CI,2024-01-21
+CUS-000263,Didier Mensah,user263@example.com,+22992586094,Nigeria,02 Mar 2025
+CUS-000264,Jean Dupont,user264@example.com,+22996324856,Bénin,07-14-2025
+CUS-000265,Grace Agbo,user265example.com,22998040224,Nigeria,05/06/2024
+CUS-000266,Grace Sow,user266@example.com,+22998965197,Ghana,2025-10-07
+CUS-000267,Aminata Sow,user267@example.com,+22997017921,CI,04-13-2024
+CUS-000268,Koffi Mensah,user268@example.com,+22996031903,CI,20 May 2024
+CUS-000269,Jean Agbo,user269@example.com,+22999007787,Ghana,2024-04-17
+CUS-000270,Koffi Dupont,user270@example.com,+22991425760,Benin,18 Apr 2024
+CUS-000271,Koffi Mensah,user271@example.com,+22994164624,Nigeria,07-23-2024
+CUS-000272,Grace Sow,user272@example.com,+22995956059,Bénin,07-25-2024
+CUS-000273,Fatou Okoro,user273@example.com,+22990743175,Ghana,29/10/2024
+CUS-000274,Aminata Dupont,user274@example.com,+22996704473,Togô,23/05/2025
+CUS-000275,Grace Mensah,user275@example.com,+22995563269,Benin,05-07-2025
+CUS-000276,Grace Agbo,user276@example.com,+22997221845,Togo,2024-01-14
+CUS-000277,Fatou Mensah,user277@example.com,+22991654343,Ghana,10 Aug 2025
+CUS-000278,Didier Okoro,user278@example.com,+22998567725,Togô,2024-04-02
+CUS-000279,Koffi Dupont,user279@example.com,+22999361576,Togo,04-13-2024
+CUS-000280,Jean Agbo,user280@example.com,+22999650848,CI,04-12-2025
+CUS-000281,Fatou Dupont,user281@example.com,+22996276684,Bénin,2024-02-21
+CUS-000282,Grace Mensah,user282@example.com,+22999874900,France,02-10-2024
+CUS-000283,Didier Dupont,user283@example.com,+22992529080,France,16 Nov 2024
+CUS-000284,Fatou Dossou,user284@example.com,+22990412092,Côte d'Ivoire,2024/04/07
+CUS-000285,Jean Dossou,user285@example.com,+22994956530,Benin,21/05/2024
+CUS-000286,Didier Dupont,user286@example.com,+22991440404,Benin,03-24-2025
+CUS-000287,Grace Agbo,user287@example.com,+22992376915,France,04-05-2024
+CUS-000288,Aminata Agbo,user288@example.com,+22995755703,CI,2024-07-06
+CUS-000289,Aminata Dupont,user289@example.com,+22993470657,Côte d'Ivoire,04-12-2025
+CUS-000290,Koffi Mensah,user290@example.com,+22995843509,Togô,04 May 2025
+CUS-000291,Grace Sow,user291@example.com,+22997351204,Togo,2024-06-19
+CUS-000292,Jean Sow,user292@example.com,+22997590804,Bénin,01/03/2024
+CUS-000293,Aminata Dupont,user293@example.com,+22995037595,Togo,27 Aug 2025
+CUS-000294,Grace Mensah,user294@example.com,22991930810,Bénin,24/03/2025
+CUS-000295,Koffi Okoro,user295@example.com,22995755892,Nigeria,2025-01-02
+CUS-000296,Jean Sow,user296@example.com,+22992757404,Ghana,13 May 2024
+CUS-000297,Aminata Sow,user297@example.com,+22994092180,Bénin,25 Apr 2024
+CUS-000298,Koffi Okoro,user298@example.com,+22999259518,Bénin,03-05-2024
+CUS-000299,Koffi Dupont,user299@example.com,+22999392706,Benin,13/01/2024
+CUS-000300,Koffi Dossou,user300@example.com,+22997751982,CI,2024-12-12

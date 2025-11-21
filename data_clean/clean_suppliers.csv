@@ -1,0 +1,21 @@
+supplier_id,name,country,status
+SUP-0001,Global Trade 1,Togo,Actif
+SUP-0002,Global Trade 2,France,Actif
+SUP-0003,Togo Supplies 3,France,Inactif
+SUP-0004,Benin Import 4,France,Actif
+SUP-0005,Benin Import 5,Nigeria,Actif
+SUP-0006,Benin Import 6,Ghana,Inactif
+SUP-0007,Global Trade 7,Togo,Actif
+SUP-0008,Maison Du Monde 8,Ghana,Inactif
+SUP-0009,Global Trade 9,Nigeria,Inactif
+SUP-0010,Maison Du Monde 10,Côte D'Ivoire,Pending
+SUP-0011,Afrotech 11,Chine,Inactif
+SUP-0012,Global Trade 12,Chine,Actif
+SUP-0013,Global Trade 13,Benin,Pending
+SUP-0014,Global Trade 14,Chine,Inactif
+SUP-0015,Benin Import 15,Chine,Pending
+SUP-0016,Benin Import 16,Togo,Actif
+SUP-0017,Maison Du Monde 17,France,Inactif
+SUP-0018,Maison Du Monde 18,Ghana,Actif
+SUP-0019,Global Trade 19,Côte D'Ivoire,Pending
+SUP-0020,Maison Du Monde 20,Côte D'Ivoire,Inactif
